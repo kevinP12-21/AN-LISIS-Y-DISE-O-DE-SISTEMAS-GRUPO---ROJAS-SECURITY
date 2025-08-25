@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cámaras — Rojas Security</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body onload="initCameras()">
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="dot"></div><h1>ROJAS SECURITY</h1></div>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="report.html">Reportar</a>
+        <a href="panic.html">Pánico</a>
+        <a href="cameras.html">Cámaras</a>
+        <a id="linkLogin" href="login.html">Entrar</a>
+        <a id="linkRegister" href="register.html">Registro</a>
+        <button id="btnLogout" class="btn ghost" style="padding:10px 14px">Salir</button>
+      </nav>
+    </header>
+
+    <div class="card">
+      <div class="subtle">CÁMARAS</div>
+      <div class="grid-cams" style="margin-top:12px">
+        <div class="cam-card cam-perm" onclick="alert('Solicitud enviada (demo)')">
+          <div class="badge">+</div>
+          <div class="title">Solicitar Permiso</div>
+          <div class="subtle">Para ver transmisiones privadas</div>
+        </div>
+        <div class="cam-card" data-cam="1"><div class="title">CÁMARA 1</div><div class="subtle">Zona Sur</div></div>
+        <div class="cam-card" data-cam="2"><div class="title">CÁMARA 2</div><div class="subtle">Zona Norte</div></div>
+        <div class="cam-card" data-cam="3"><div class="title">CÁMARA 3</div><div class="subtle">Zona Oeste</div></div>
+        <div class="cam-card" data-cam="4"><div class="title">CÁMARA 4</div><div class="subtle">Zona Oeste</div></div>
+        <div class="cam-card" data-cam="5"><div class="title">CÁMARA 5</div><div class="subtle">Interior del gimnasio</div></div>
+        <div class="cam-card" data-cam="6"><div class="title">CÁMARA 6</div><div class="subtle">Exterior del gimnasio</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="camModal" class="modal">
+    <div class="sheet">
+      <span id="closeModal" class="close-x">✕</span>
+      <h3 id="feedTitle" style="margin:6px 0 12px">Cámara</h3>
+      <div id="mockFeed" class="mockfeed"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

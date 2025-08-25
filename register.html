@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro — Rojas Security</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body onload="initRegister()">
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="dot"></div><h1>ROJAS SECURITY</h1></div>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="report.html">Reportar</a>
+        <a href="panic.html">Pánico</a>
+        <a href="cameras.html">Cámaras</a>
+        <a id="linkLogin" href="login.html">Entrar</a>
+        <a id="linkRegister" href="register.html">Registro</a>
+        <button id="btnLogout" class="btn ghost" style="padding:10px 14px">Salir</button>
+      </nav>
+    </header>
+
+    <div class="card" style="max-width:560px; margin:auto">
+      <div class="subtle">CREA TU CUENTA</div>
+      <h2 class="section-title">Registro</h2>
+      <form id="formRegister" class="form" autocomplete="on">
+        <input class="input" type="text" name="name" placeholder="Nombre completo" required>
+        <input class="input" type="email" name="email" placeholder="Correo" required>
+        <input class="input" type="password" name="pass" placeholder="Contraseña" required minlength="4">
+        <div class="row">
+          <button class="btn primary" type="submit">Registrarme</button>
+          <a class="btn ghost" href="login.html">Ya tengo cuenta</a>
+        </div>
+      </form>
+      <p class="footer-note">Demo local. No uses contraseñas reales.</p>
+    </div>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

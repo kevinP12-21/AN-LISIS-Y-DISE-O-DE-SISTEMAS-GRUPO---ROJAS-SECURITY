@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROJAS SECURITY — Inicio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="dot"></div><h1>ROJAS SECURITY</h1></div>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="report.html">Reportar incidente</a>
+        <a href="panic.html">Botón de pánico</a>
+        <a href="cameras.html">Cámaras</a>
+        <a id="linkLogin" href="login.html">Entrar</a>
+        <a id="linkRegister" href="register.html">Registro</a>
+        <button id="btnLogout" class="btn ghost" style="padding:10px 14px">Salir</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card" style="padding:28px">
+        <div class="subtle">INTERFAZ DE INICIO</div>
+        <h2 class="section-title">Bienvenido/a</h2>
+        <p class="subtle" style="margin-top:6px">Elige una opción para comenzar</p>
+        <div class="grid" style="margin-top:16px">
+          <a class="btn primary" href="#" onclick="return go('report.html')">Reportar incidente →</a>
+          <a class="btn danger" href="#" onclick="return go('panic.html')">Activar botón de pánico →</a>
+          <a class="btn ghost" href="#" onclick="return go('cameras.html')">Ver cámaras →</a>
+          <a class="btn" href="#" onclick="alert('Información del Gym: Rojas GYM. Redes: IG @rojasgym, Tel: +593 99 999 9999 (demo)');return false;">Información del Gym</a>
+          <a class="btn" href="#" onclick="alert('Redes y teléfono: IG @rojasgym · FB RojasGym · Tel +593 99 999 9999 (demo)');return false;">Redes y teléfono</a>
+          <a class="btn" href="#" onclick="alert('Ayuda rápida: si necesitas asistencia toca “Reportar incidente” o el Botón de pánico. Esta es una demo local.');return false;">Ayuda</a>
+        </div>
+        <p class="footer-note">⚠️ Este proyecto es una <strong>demo local</strong> con HTML, CSS y JS. No envía datos a servidores; usa <span class="kbd">localStorage</span> para simular.</p>
+      </div>
+
+      <div class="card" style="text-align:center">
+        <div class="badge">ROJAS GYM</div>
+        <div style="height:220px; margin:16px 0; border-radius:14px; background:
+            radial-gradient(60% 80% at 60% 30%, rgba(255,255,255,.06), transparent 60%),
+            radial-gradient(50% 60% at 40% 70%, rgba(137,255,189,.08), transparent 60%),
+            linear-gradient(120deg, #0a0f1f, #0e1630);
+            border:1px solid #2a365a; display:grid; place-items:center;">
+          <div style="font-size:42px; letter-spacing:.2em">R<span style="opacity:.8">|</span>S</div>
+        </div>
+        <p class="subtle">Logo de muestra</p>
+      </div>
+    </section>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reportar Incidente — Rojas Security</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body onload="initReport()">
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="dot"></div><h1>ROJAS SECURITY</h1></div>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="report.html">Reportar</a>
+        <a href="panic.html">Pánico</a>
+        <a href="cameras.html">Cámaras</a>
+        <a id="linkLogin" href="login.html">Entrar</a>
+        <a id="linkRegister" href="register.html">Registro</a>
+        <button id="btnLogout" class="btn ghost" style="padding:10px 14px">Salir</button>
+      </nav>
+    </header>
+
+    <div class="row" style="align-items:flex-start">
+      <div class="card" style="flex:1">
+        <div class="subtle">TIPO DE INCIDENTE — SELECCIONE UNA</div>
+        <div id="chosenType" class="badge" style="margin:8px 0 12px">Sin seleccionar</div>
+        <div class="incident-types">
+          <div class="type" data-value="robo"><div style="font-size:28px">🧰</div><span>Robo</span></div>
+          <div class="type" data-value="vandalismo"><div style="font-size:28px">🖥️</div><span>Vandalismo</span></div>
+          <div class="type" data-value="accidente"><div style="font-size:28px">🎧</div><span>Accidente</span></div>
+          <div class="type" data-value="asesinato"><div style="font-size:28px">⚔️</div><span>Asesinato</span></div>
+          <div class="type" data-value="extorsion"><div style="font-size:28px">💣</div><span>Extorsión</span></div>
+          <div class="type" data-value="peleas"><div style="font-size:28px">🥊</div><span>Peleas</span></div>
+        </div>
+      </div>
+
+      <div class="card" style="flex:1">
+        <div class="subtle">Rellene los datos</div>
+        <form id="reportForm" class="form">
+          <input type="hidden" name="type">
+          <div class="row">
+            <label class="btn ghost" for="photo">Tomar / subir foto<input id="photo" name="photo" type="file" accept="image/*" capture="environment" style="display:none"></label>
+            <button type="button" id="btnLoc" class="btn">Ubicación</button>
+            <input id="locHidden" name="loc" type="hidden">
+          </div>
+          <div class="kpi">Ubicación: <span id="locOut" class="subtle">—</span></div>
+          <textarea class="textarea" name="desc" placeholder="Descripción del incidente..." required></textarea>
+          <div class="row">
+            <button class="btn primary" type="submit">Enviar reporte</button>
+            <a class="btn ghost" href="index.html">Volver al menú</a>
+            <button class="btn success" type="button" onclick="alert('Notificaciones activadas (demo)')">Notificaciones</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <p class="footer-note">Los reportes se guardan en <span class="kbd">localStorage</span> para fines de demostración.</p>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
